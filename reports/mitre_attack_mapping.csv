@@ -1,0 +1,7 @@
+tactic,technique,technique_id,description,mapping_status
+Initial Access,Phishing,T1566,Investigate email and web evidence for phishing activity.,Reference mapping - not detected
+Execution,Command and Scripting Interpreter,T1059,Investigate endpoint logs for suspicious command execution.,Reference mapping - not detected
+Persistence,Scheduled Task/Job,T1053,Investigate scheduled tasks for persistence mechanisms.,Reference mapping - not detected
+Credential Access,OS Credential Dumping,T1003,Investigate evidence of credential dumping on endpoints.,Reference mapping - not detected
+Discovery,System Network Configuration Discovery,T1016,Investigate commands and logs showing network discovery.,Reference mapping - not detected
+Exfiltration,Exfiltration Over C2 Channel,T1041,Investigate evidence of data transfer over command-and-control channels.,Reference mapping - not detected

@@ -1,0 +1,6 @@
+indicator_type,indicator,source,context
+ip,8.8.8.8,Manual,Public DNS example
+domain,google.com,Manual,Example domain
+url,https://google.com,Manual,Example URL
+sha256,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,Manual,Synthetic test hash
+ip,999.999.999.999,Manual,Invalid IP test

@@ -1,0 +1,6 @@
+investigation_time,indicator,indicator_type,malicious,suspicious,harmless,undetected,status
+2026-12-02T21:49:44+05:30,8.8.8.8,ip,1,0,53,38,Completed
+2026-12-02T21:49:46+05:30,google.com,domain,0,0,61,31,Completed
+2026-12-02T21:49:48+05:30,https://google.com,url,0,0,63,30,Completed
+2026-12-02T21:49:49+05:30,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,sha256,,,,,Not found in VirusTotal
+2026-12-02T21:49:50+05:30,999.999.999.999,ip,,,,,Invalid IOC format
